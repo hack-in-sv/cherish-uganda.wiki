@@ -1,5 +1,3 @@
-## Summary
-
 Improve Cherish Uganda’s ability to track and share information about children living with HIV across different service areas.
 
 ## Background
