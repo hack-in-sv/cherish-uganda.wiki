@@ -1,10 +1,12 @@
-The MVP will focus on the development of a mobile app to collect field survey data for children for use by Cherish Uganda. Initially, this will focus on the UNESCO-developed Child Status Index (CSI) that the Ugandan government has requested Cherish Uganda use.
+The MVP will focus on the development of a mobile app to collect field survey data for children for use by Cherish Uganda, specifically, the UNESCO-developed Child Status Index (CSI) that the Ugandan government has requested Cherish Uganda use. See [Child Status Index (CSI) Resources](https://github.com/hack-in-sv/cherish-uganda/wiki/Child-Status-Index-(CSI)-Resources) for background on the survey instrument.
 
 ## Motivation
 
 ### Impact
 
-Identifying children at risk of abandonment or neglect and providing support to their families before they enter residential care and providing ongoing support to children who are re-united with family members and/or friends is a strategic focus of Cherish Uganda. This product will enable Cherish Uganda to more easily record field surveys, organize and share the recorded data and to analyze that data in order to identify trends and prioritize intervention.
+Identifying children at risk of abandonment or neglect, providing support to their families before they enter residential care and providing ongoing support to children who are re-united with family members friends are among the highest strategic priorities for Cherish Uganda. This represents a shift from NGOs providing direct care to needy individuals, to cultivating strong, healthy communities that are less reliant on governmental and NGO support.
+
+This product will enable Cherish Uganda to more easily record field surveys, organize and share the recorded data and to analyze that data in order to identify trends and prioritize intervention.
 
 ### Product
 
@@ -17,27 +19,31 @@ The CSI mobile app MVP will allow us to:
 
 ## Features
 
-* Google Forms-based implementation of the CSI survey instrument
-* Core web-based application
-* Staff account management
-* Child profile page
+* Google Forms-based implementation of the CSI survey instrument (see #1, #7)
+* Core web-based application (see #2, #5)
+* Staff account management (see #3, #4)
+* Child profile page (see #6)
+* Administrator dashboard (see #9)
+* Survey response view (see #8)
 
-## Resources
+Once these features are completed, we will revisit the survey instrument and consider implementing a custom UI. This will likely constitute the next phase of development.
 
-The Child Status Index Reference Page (first link below) is the main reference for the CSI survey and related research. Other references point back to material from this site. These other references are included because they may have additional resources that can help contextualize the CSI tool and/or help us think about other approaches to assessing and monitoring child health and wellbeing.
+## Tech Stack (provisional)
 
-* [Child Status Index Reference Page](https://www.measureevaluation.org/resources/tools/ovc/child-status-index)
-* [USAID Overview: Child Status Index](https://www.usaidassist.org/resources/child-status-index)
-* [Toolkits by K4 Health: Child Status Index](https://www.k4health.org/toolkits/measuring-success/child-status-index-tool-assessing-well-being-orphans-and-vulnerable) 
-* [OVC Support: Child Status Index](https://ovcsupport.org/resource/child-status-index-a-tool-for-assessing-the-well-being-of-ovc/) 
-* [Save The Children: Childe Status Index](https://resourcecentre.savethechildren.net/library/child-status-index-usage-assessment)
+* Google Forms (for the initial survey)
 
-Note that there is a [clarification regarding the usage of the child status index](https://www.measureevaluation.org/resources/publications/fs-12-75) that I found via [this entry on the MEASURE blog](https://measureevaluation.wordpress.com/2014/07/10/me-tool-of-the-month-child-status-index/)
+### Main App, Server Side
 
-### For additional resources see: 
+* Node+Express
+* PostgreSQL
+* Sequelize (ORM)
+* PassportJS (Auth) with Google's OAuth2.0 to authenticate only Cherish Uganda email accounts
+* Nunjucks (view templates)
+* Heroku (hosting)
+* GitHub (hosting)
+* CircleCI (automated build infrastructure)
 
-At the moment, these are resources that I (Neal) have found via a quick skim of Google search results. I have not evaluated them thoroughly. Many have some useful material but may or may not have material which runs counter to core commitments of various Christian communities.
+### Main App, Front End
 
-* [Save the Children Resource Centre](https://resourcecentre.savethechildren.net/)
-* [OVC Support Home](https://ovcsupport.org/) A global hub on children and HIV
-* [K4 Health](https://www.k4health.org/) Helps people around the world learn, share, and act on critical family planning and public health knowledge.
+TBD. Initially this may be minimal, but will need to discuss HTML/CSS framework (Bootstrap, SemanticUI), React vs Vue, etc.
+
