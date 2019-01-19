@@ -19,18 +19,24 @@ The CSI mobile app MVP will allow us to:
 
 ## Features
 
-* Google Forms-based implementation of the CSI survey instrument (see #1, #7)
-* Core web-based application (see #2, #5)
-* Staff account management (see #3, #4)
-* Child profile page (see #6)
-* Administrator dashboard (see #9)
-* Survey response view (see #8)
+* Google Forms-based implementation of the CSI survey instrument (see [#1](https://github.com/hack-in-sv/cherish-uganda/issues/1), [#7](https://github.com/hack-in-sv/cherish-uganda/issues/7))
+* Core web-based application (see [#2](https://github.com/hack-in-sv/cherish-uganda/issues/2), [#5](https://github.com/hack-in-sv/cherish-uganda/issues/5))
+* Staff account management (see [#4](https://github.com/hack-in-sv/cherish-uganda/issues/4), [#4](https://github.com/hack-in-sv/cherish-uganda/issues/4))
+* Child profile page (see [#6](https://github.com/hack-in-sv/cherish-uganda/issues/6))
+* Administrator dashboard (see [#9](https://github.com/hack-in-sv/cherish-uganda/issues/9))
+* Survey response view (see [#8](https://github.com/hack-in-sv/cherish-uganda/issues/8))
+
+We'll use the [MVP Project](https://github.com/hack-in-sv/cherish-uganda/projects/1) to track issues and work in progress against the [MVP Milestone](https://github.com/hack-in-sv/cherish-uganda/milestone/1)
 
 Once these features are completed, we will revisit the survey instrument and consider implementing a custom UI. This will likely constitute the next phase of development.
 
 ## Tech Stack (provisional)
 
-* Google Forms (for the initial survey)
+### Mobile App
+
+Initially, we'll use Google Forms to collect survey data and Google Script triggers to manipulate that data and send it to our back-end application. 
+
+Eventually, this will need to be a more-full featured app which may be progressive web app or native app. The principal target is Android devices and/or tablets. 
 
 ### Main App, Server Side
 
