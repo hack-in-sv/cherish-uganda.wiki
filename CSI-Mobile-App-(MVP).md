@@ -1,5 +1,7 @@
 The MVP will focus on the development of a mobile app to collect field survey data for children for use by Cherish Uganda, specifically, the UNESCO-developed Child Status Index (CSI) that the Ugandan government has requested Cherish Uganda use. See [Child Status Index (CSI) Resources](https://github.com/hack-in-sv/cherish-uganda/wiki/Child-Status-Index-(CSI)-Resources) for background on the survey instrument.
 
+We'll use the [MVP Project](https://github.com/hack-in-sv/cherish-uganda/projects/1) to track issues and work in progress against the [MVP Milestone](https://github.com/hack-in-sv/cherish-uganda/milestone/1)
+
 ## Motivation
 
 ### Impact
@@ -25,8 +27,6 @@ The CSI mobile app MVP will allow us to:
 * Child profile page (see [#6](https://github.com/hack-in-sv/cherish-uganda/issues/6))
 * Administrator dashboard (see [#9](https://github.com/hack-in-sv/cherish-uganda/issues/9))
 * Survey response view (see [#8](https://github.com/hack-in-sv/cherish-uganda/issues/8))
-
-We'll use the [MVP Project](https://github.com/hack-in-sv/cherish-uganda/projects/1) to track issues and work in progress against the [MVP Milestone](https://github.com/hack-in-sv/cherish-uganda/milestone/1)
 
 Once these features are completed, we will revisit the survey instrument and consider implementing a custom UI. This will likely constitute the next phase of development.
 
